@@ -1,3 +1,11 @@
+# Navigation
+- [Home](https://github.com/DaDevMikey/one-ui-8.5-apk-s/wiki)
+- [Compatibility & Known Issues](https://github.com/DaDevMikey/one-ui-8.5-apk-s/wiki/Compatibility-&-Known-Issues)
+- [FAQ Troubleshooting](https://github.com/DaDevMikey/one-ui-8.5-apk-s/wiki/FAQ---Troubleshooting)
+- [Installation Guide (Recommended)](https://github.com/DaDevMikey/one-ui-8.5-apk-s/wiki/Installation-Guide-(Recommended))
+- [Manual Installation (Advanced)](https://github.com/DaDevMikey/one-ui-8.5-apk-s/wiki/Manual-Installation-(Advanced))
+- [What's in the Repo? (APK List)](https://github.com/DaDevMikey/one-ui-8.5-apk-s/wiki/What's-in-the-Repo%3F-(APK-List))
+
 # Welcome to the One UI 8.5 APKs Wiki!
 
 This repo stores APKs from One UI 8.5. These apps are ported to work on other devices using a set of modules.

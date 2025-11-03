@@ -1,0 +1,1 @@
+Best compatibility is with one ui 7 or 8 and not another android skin. the apps provided in this repo and on our telegram have not been modified by me or anyone in any way, and are directly pulled from samsung's firmware files. If you try to install the module and/or apps on any other android manufactorer support and compatibility is not promised.

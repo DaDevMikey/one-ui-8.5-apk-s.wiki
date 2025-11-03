@@ -41,3 +41,7 @@ These core apps need specific One UI 8.5 system libraries to run. Without them, 
 * I am also not responsible for you getting in trouble for using any of the features in this module, including but not limited to Call Recording, 5GHz Hotspot, Bixby, leaked APK's etc.
 */
 ```
+
+# Is my device supported?
+
+Almost all phones running android 15 and above are supported, sometimes some apks dont work on android 15, but do on android 16 (One UI 8), best compatibility is with one ui 7 or 8 and not another android skin. the apps provided in this repo and on our telegram have not been modified in any way, and are directly pulled from samsung's firmware files.

@@ -8,8 +8,8 @@
 
 * **One UI 7 / Android 15:**
     * **NOT RECOMMENDED.** Using this on One UI 7 devices is high-risk.
-    * **Known Crashes:** The **Phone app** and **Contacts app** for esxample are known to crash.
-    * The latest module (v1.0.2+) tries to prevent these specific apps from installing on One UI 7, but other issues may exist.
+    * **Known Crashes:** The **Phone app** and **Contacts app** for example are known to crash (Seems to be resolved in the latest builds but you're never 100 sure, the contacts app works but updating the contacts provider doesn't).
+    * The latest module version (v2.0.1+) tries to prevent these specific apps from installing on One UI 7, but other issues may still exist.
     * The installer (v1.0.1+) will show warnings for Android 15.
 
 * **Core System Apps:**
